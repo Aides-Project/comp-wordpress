@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "wordpress",
+  "name": "WordPress",
+  "version": "1.0.0",
+  "minAidesVersion": "0.8.3",
+  "description": "Prepare WordPress drafts and review posts before publication.",
+  "license": "MIT",
+  "keywords": [
+    "WordPress",
+    "blog",
+    "publishing",
+    "drafts",
+    "博客",
+    "草稿",
+    "定时发布"
+  ],
+  "connectors": [
+    {
+      "id": "wordpress",
+      "name": "Self-hosted WordPress",
+      "entry": "connector/wordpress.json"
+    },
+    {
+      "id": "local",
+      "name": "Local drafts",
+      "entry": "connector/local.json"
+    }
+  ],
+  "skills": [
+    {
+      "id": "wordpress",
+      "name": "Draft a blog post",
+      "entry": "skills/wordpress/SKILL.md",
+      "optionalRequires": [
+        "connector:wordpress"
+      ],
+      "aliases": [
+        "撰写博客草稿"
+      ],
+      "examples": [
+        "Turn these meeting notes into a blog draft.",
+        "把会议记录整理成博客草稿。"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "posts",
+      "name": "Posts and publication",
+      "entry": "views/posts.json",
+      "requires": [
+        "connector:wordpress"
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Media upload",
+      "entry": "views/media.json",
+      "requires": [
+        "connector:wordpress"
+      ]
+    },
+    {
+      "id": "terms",
+      "name": "Categories and tags",
+      "entry": "views/terms.json",
+      "requires": [
+        "connector:wordpress"
+      ]
+    },
+    {
+      "id": "drafts",
+      "name": "Local drafts",
+      "entry": "views/drafts.json",
+      "requires": [
+        "connector:local"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "queue",
+      "name": "Review and schedule",
+      "entry": "widgets/queue.json",
+      "requires": [
+        "connector:wordpress",
+        "view:posts"
+      ]
+    }
+  ]
+}

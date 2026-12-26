@@ -1,0 +1,167 @@
+{
+  "presentationVersion": 4,
+  "title": "@l10n:view.drafts.name",
+  "accessibility": "@l10n:view.drafts.name",
+  "state": {
+    "new_title": "",
+    "new_body": "",
+    "edit_title": "",
+    "edit_body": "",
+    "offset": 0
+  },
+  "emptyState": "@l10n:localEmpty",
+  "errorState": "@l10n:localError",
+  "dataSources": [
+    {
+      "id": "localrows",
+      "name": "@l10n:op.localrows",
+      "operation": "localrows",
+      "input": {
+        "limit": 5,
+        "offset": "$state.offset"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "add",
+      "name": "@l10n:op.save",
+      "operation": "save",
+      "input": {
+        "revision": "$data.localrows.revision",
+        "records": [
+          {
+            "title": "$state.new_title",
+            "body": "$state.new_body",
+            "id": "$new.id"
+          }
+        ]
+      }
+    },
+    {
+      "id": "change",
+      "name": "@l10n:op.save",
+      "operation": "save",
+      "input": {
+        "revision": "$data.localrows.revision",
+        "records": [
+          {
+            "id": "$row.id",
+            "version": "$row.version",
+            "title": "$state.edit_title",
+            "body": "$state.edit_body"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delete",
+      "name": "@l10n:op.delete",
+      "operation": "delete",
+      "input": {
+        "revision": "$data.localrows.revision",
+        "id": "$row.id",
+        "version": "$row.version"
+      }
+    }
+  ],
+  "layout": [
+    {
+      "type": "text",
+      "text": "@l10n:drafts"
+    },
+    {
+      "type": "sheet",
+      "title": "@l10n:field.new",
+      "children": [
+        {
+          "type": "input",
+          "title": "@l10n:field.title",
+          "id": "new_title",
+          "required": true
+        },
+        {
+          "type": "multiline",
+          "title": "@l10n:field.body",
+          "id": "new_body",
+          "required": true
+        },
+        {
+          "type": "text",
+          "text": "@l10n:preview",
+          "arguments": {
+            "title": "$state.new_title",
+            "body": "$state.new_body"
+          }
+        },
+        {
+          "type": "button",
+          "title": "@l10n:op.save",
+          "action": "add"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "id": "offset",
+      "title": "@l10n:field.offset",
+      "integer": true
+    },
+    {
+      "type": "list",
+      "source": "localrows",
+      "fields": [
+        "title",
+        "body"
+      ],
+      "columns": {
+        "title": {
+          "label": "@l10n:field.title"
+        },
+        "body": {
+          "label": "@l10n:field.body"
+        }
+      },
+      "title": "@l10n:op.localrows",
+      "children": [
+        {
+          "type": "input",
+          "title": "@l10n:field.title",
+          "id": "edit_title",
+          "required": true,
+          "initialField": "title"
+        },
+        {
+          "type": "multiline",
+          "title": "@l10n:field.body",
+          "id": "edit_body",
+          "required": true,
+          "initialField": "body"
+        },
+        {
+          "type": "text",
+          "text": "@l10n:preview",
+          "arguments": {
+            "title": "$state.edit_title",
+            "body": "$state.edit_body"
+          }
+        },
+        {
+          "type": "button",
+          "title": "@l10n:op.save",
+          "action": "change"
+        },
+        {
+          "type": "button",
+          "title": "@l10n:op.delete",
+          "action": "delete"
+        }
+      ]
+    },
+    {
+      "type": "navigation",
+      "title": "@l10n:view.posts.name",
+      "target": "posts"
+    }
+  ]
+}

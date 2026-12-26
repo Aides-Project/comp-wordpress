@@ -1,0 +1,217 @@
+{
+  "datasets": [
+    {
+      "id": "drafts",
+      "name": "Local drafts",
+      "version": 1,
+      "collections": [
+        {
+          "id": "posts",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              },
+              "body": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "body"
+            ],
+            "additionalProperties": false
+          },
+          "unique": [
+            "id"
+          ]
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "localrows",
+      "name": "Read local drafts",
+      "aliases": [
+        "读取本地草稿"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "limit",
+          "offset"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object"
+      },
+      "effects": [
+        "read"
+      ],
+      "availability": [
+        "view"
+      ],
+      "execution": {
+        "adapter": "storage",
+        "action": "list",
+        "slot": "drafts",
+        "collection": "posts"
+      }
+    },
+    {
+      "id": "save",
+      "name": "Save locally",
+      "aliases": [
+        "保存到本地"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512
+                },
+                "body": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "version": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "id",
+                "title",
+                "body"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1,
+            "minItems": 1
+          }
+        },
+        "required": [
+          "revision",
+          "records"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object"
+      },
+      "effects": [
+        "create",
+        "update"
+      ],
+      "availability": [
+        "view"
+      ],
+      "execution": {
+        "adapter": "storage",
+        "action": "commit",
+        "slot": "drafts",
+        "collection": "posts"
+      },
+      "verification": {
+        "revision": "revision",
+        "changed": "changed"
+      }
+    },
+    {
+      "id": "delete",
+      "name": "Delete local draft",
+      "aliases": [
+        "删除本地草稿"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "id",
+          "version",
+          "revision"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object"
+      },
+      "effects": [
+        "delete"
+      ],
+      "availability": [
+        "view"
+      ],
+      "execution": {
+        "adapter": "storage",
+        "action": "delete",
+        "slot": "drafts",
+        "collection": "posts"
+      },
+      "verification": {
+        "revision": "revision",
+        "changed": "changed"
+      }
+    }
+  ]
+}
