@@ -1,0 +1,161 @@
+{
+  "presentationVersion": 4,
+  "title": "@l10n:view.media.name",
+  "accessibility": "@l10n:view.media.name",
+  "configuration": {
+    "type": "object",
+    "properties": {
+      "resource": {
+        "type": "string",
+        "format": "resource",
+        "title": "@l10n:field.resource"
+      }
+    },
+    "required": [
+      "resource"
+    ],
+    "additionalProperties": false
+  },
+  "state": {
+    "alt": "",
+    "localOffset": 0
+  },
+  "emptyState": "@l10n:mediaEmpty",
+  "errorState": "@l10n:error",
+  "dataSources": [
+    {
+      "id": "list",
+      "name": "@l10n:op.list",
+      "operation": "list",
+      "input": {
+        "limit": 50,
+        "offset": "$state.localOffset"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "read",
+      "name": "@l10n:op.read",
+      "operation": "read",
+      "input": {
+        "handle": "$row.handle"
+      }
+    },
+    {
+      "id": "upload",
+      "name": "@l10n:op.upload",
+      "operation": "upload",
+      "input": {
+        "resource": "$state.resource",
+        "handle": "$result.handle",
+        "name": "$result.name",
+        "digest": "$result.digest",
+        "alt": "$state.alt"
+      }
+    }
+  ],
+  "layout": [
+    {
+      "type": "text",
+      "text": "@l10n:media"
+    },
+    {
+      "type": "number",
+      "id": "localOffset",
+      "title": "@l10n:field.localOffset",
+      "integer": true
+    },
+    {
+      "type": "input",
+      "id": "alt",
+      "title": "@l10n:field.alt"
+    },
+    {
+      "type": "list",
+      "source": "list",
+      "fields": [
+        "name",
+        "size",
+        "kind"
+      ],
+      "columns": {
+        "name": {
+          "label": "@l10n:field.name"
+        },
+        "size": {
+          "label": "@l10n:field.size"
+        },
+        "kind": {
+          "label": "@l10n:field.kind"
+        }
+      },
+      "title": "@l10n:op.list",
+      "children": [
+        {
+          "type": "button",
+          "title": "@l10n:op.read",
+          "action": "read"
+        },
+        {
+          "type": "result",
+          "action": "read",
+          "fields": [
+            "name",
+            "size",
+            "mediaType",
+            "digest"
+          ],
+          "columns": {
+            "name": {
+              "label": "@l10n:field.name"
+            },
+            "size": {
+              "label": "@l10n:field.size"
+            },
+            "mediaType": {
+              "label": "@l10n:field.mediaType"
+            },
+            "digest": {
+              "label": "@l10n:field.digest"
+            }
+          }
+        },
+        {
+          "type": "button",
+          "title": "@l10n:op.upload",
+          "action": "upload"
+        }
+      ]
+    },
+    {
+      "type": "result",
+      "action": "upload",
+      "fields": [
+        "site",
+        "id",
+        "alt",
+        "digest"
+      ],
+      "columns": {
+        "site": {
+          "label": "@l10n:field.site"
+        },
+        "id": {
+          "label": "@l10n:field.id"
+        },
+        "alt": {
+          "label": "@l10n:field.alt"
+        },
+        "digest": {
+          "label": "@l10n:field.digest"
+        }
+      }
+    },
+    {
+      "type": "navigation",
+      "title": "@l10n:view.posts.name",
+      "target": "posts"
+    }
+  ]
+}

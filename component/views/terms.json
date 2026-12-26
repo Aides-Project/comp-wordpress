@@ -1,0 +1,111 @@
+{
+  "presentationVersion": 4,
+  "title": "@l10n:view.terms.name",
+  "accessibility": "@l10n:view.terms.name",
+  "configuration": {
+    "type": "object",
+    "properties": {
+      "resource": {
+        "type": "string",
+        "format": "resource",
+        "title": "@l10n:field.resource"
+      }
+    },
+    "required": [
+      "resource"
+    ],
+    "additionalProperties": false
+  },
+  "state": {
+    "kind": "categories",
+    "search": "",
+    "page": "1"
+  },
+  "emptyState": "@l10n:termsEmpty",
+  "errorState": "@l10n:error",
+  "dataSources": [
+    {
+      "id": "terms",
+      "name": "@l10n:op.terms",
+      "operation": "terms",
+      "input": {
+        "resource": "$state.resource",
+        "kind": "$state.kind",
+        "search": "$state.search",
+        "page": "$state.page"
+      }
+    }
+  ],
+  "actions": [],
+  "layout": [
+    {
+      "type": "text",
+      "text": "@l10n:terms"
+    },
+    {
+      "type": "picker",
+      "id": "kind",
+      "title": "@l10n:field.kind",
+      "options": [
+        "categories",
+        "tags"
+      ],
+      "optionLabels": [
+        "@l10n:option.categories",
+        "@l10n:option.tags"
+      ]
+    },
+    {
+      "type": "search",
+      "id": "search",
+      "title": "@l10n:field.search"
+    },
+    {
+      "type": "input",
+      "id": "page",
+      "title": "@l10n:field.page"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "text",
+          "text": "@l10n:field.next"
+        },
+        {
+          "type": "text",
+          "source": "terms",
+          "fields": [
+            "next"
+          ],
+          "columns": {
+            "next": {
+              "label": "@l10n:field.next"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "source": "terms",
+      "fields": [
+        "id",
+        "title"
+      ],
+      "columns": {
+        "id": {
+          "label": "@l10n:field.id"
+        },
+        "title": {
+          "label": "@l10n:field.title"
+        }
+      }
+    },
+    {
+      "type": "navigation",
+      "title": "@l10n:view.posts.name",
+      "target": "posts"
+    }
+  ]
+}
