@@ -41,7 +41,7 @@ WordPress 核心接口不支持原子版本条件。最后核对摘要至发出�
 
 ## 开发 {#development}
 
-按照[英文开发步骤](README.md#development)使用固定版本工具检查清单、双语、测试、发布资料和压缩包。候选工具仅供隔离验证，保持工作流引用不变。宿主执行 EcoN11WordPressTests，另在独立环境验证页面正常、空、拒绝、错误状态以及归档安装、移除。当前未正式上架。
+使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。按[英文开发步骤](README.md#development)检查清单、双语、测试、发布资料和压缩包。宿主执行 EcoN11WordPressTests，另在独立环境验证页面正常、空、拒绝、错误状态以及归档安装、移除。
 
 ## 贡献 {#contributing}
 

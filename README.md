@@ -41,7 +41,7 @@ WordPress core has no atomic revision precondition for these operations. Another
 
 ## Development
 
-Use the [pinned tools](https://github.com/Aides-Project/components/tree/fb38dca1f923a86fb6eb452a2a873de701b58a26) and set AIDES_COMPONENT_CLI to the absolute path to cli/index.mts. Test ecosystem services with the separately reviewed candidate CLI until the public pin supports them. Keep workflow pins unchanged. Only component/ is packaged.
+Use Node.js 24.12 or later. Set AIDES_COMPONENT_CLI to the absolute path of cli/index.mts in the [pinned tools checkout](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020). Use the CLI and SDK from that same revision. Only component/ is packaged.
 
 ~~~sh
 node "$AIDES_COMPONENT_CLI" inspect
@@ -55,7 +55,7 @@ node "$AIDES_COMPONENT_CLI" package
 node "$AIDES_COMPONENT_CLI" verify dist/*.zip dist/*.sha256
 ~~~
 
-Use isolated identities for installation and removal tests. Run EcoN11WordPressTests in the host and exercise every page with normal, empty, denied and error states. The prepared package has no production listing. Suggested GitHub About text is “Prepare WordPress drafts and review posts before publication.”
+Use isolated identities for installation and removal tests. Run EcoN11WordPressTests in the host and exercise every page with normal, empty, denied and error states. Suggested GitHub About text is “Prepare WordPress drafts and review posts before publication.”
 
 ## Contributing
 

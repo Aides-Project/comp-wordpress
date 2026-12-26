@@ -16,4 +16,4 @@
 
 ### Upgrade
 
-- Requires Aides 0.8.3 and ecosystem services v2. Configure workspace storage separately from the self-hosted site. Verify author and role permissions before enabling writes.
+- Requires ecosystem services v2. Configure workspace storage separately from the self-hosted site. Verify author and role permissions before enabling writes.
