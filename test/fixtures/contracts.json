@@ -1,0 +1,1197 @@
+[
+  {
+    "connector": "wordpress",
+    "operation": "posts",
+    "input": {
+      "resource": "7",
+      "status": "draft",
+      "page": "1"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "posts",
+    "input": {
+      "resource": "7",
+      "status": "draft",
+      "page": "1"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "posts",
+    "input": {
+      "resource": "7",
+      "status": "draft",
+      "page": "1"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "posts",
+    "input": {
+      "resource": "7",
+      "status": "draft",
+      "page": "1"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "posts",
+    "input": {
+      "resource": "7",
+      "status": "draft",
+      "page": "1"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "posts",
+    "input": {
+      "resource": "7",
+      "status": "draft",
+      "page": "1",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "queue",
+    "input": {
+      "resource": "7"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "queue",
+    "input": {
+      "resource": "7"
+    },
+    "caller": "widget",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "queue",
+    "input": {
+      "resource": "7"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "queue",
+    "input": {
+      "resource": "7"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "queue",
+    "input": {
+      "resource": "7"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "queue",
+    "input": {
+      "resource": "7",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "terms",
+    "input": {
+      "resource": "7",
+      "kind": "categories",
+      "page": "1"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "terms",
+    "input": {
+      "resource": "7",
+      "kind": "categories",
+      "page": "1"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "terms",
+    "input": {
+      "resource": "7",
+      "kind": "categories",
+      "page": "1"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "terms",
+    "input": {
+      "resource": "7",
+      "kind": "categories",
+      "page": "1"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "terms",
+    "input": {
+      "resource": "7",
+      "kind": "categories",
+      "page": "1"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "terms",
+    "input": {
+      "resource": "7",
+      "kind": "categories",
+      "page": "1",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "compare",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "compare",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "compare",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "compare",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "compare",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "compare",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one"
+    },
+    "caller": "agent",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "create",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "edit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "submit",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "schedule",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "when": "2027-11-07T01:30:00-05:00",
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "publish",
+    "input": {
+      "resource": "7",
+      "title": "Trip",
+      "body": "Day one",
+      "categories": "8",
+      "tags": "",
+      "image": "0",
+      "id": "42",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "zone": "America/New_York",
+      "checked": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "upload",
+    "input": {
+      "resource": "7",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "poster.png",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {},
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {},
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {},
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {},
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {},
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "list",
+    "input": {
+      "status": "publish"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "read",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "read",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "read",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "read",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "caller": "automation",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "read",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "caller": "script",
+    "expect": "deny"
+  },
+  {
+    "connector": "wordpress",
+    "operation": "read",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "url": "https://wrong.example"
+    },
+    "caller": "view",
+    "expect": "deny"
+  },
+  {
+    "connector": "local",
+    "operation": "localrows",
+    "input": {
+      "limit": 5,
+      "offset": 0
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "local",
+    "operation": "localrows",
+    "input": {
+      "limit": 5,
+      "offset": 0
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "local",
+    "operation": "localrows",
+    "input": {
+      "limit": 5,
+      "offset": 0
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "local",
+    "operation": "save",
+    "input": {
+      "records": [
+        {
+          "id": "one",
+          "title": "Trip",
+          "body": "Day one"
+        }
+      ],
+      "revision": 0
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "local",
+    "operation": "save",
+    "input": {
+      "records": [
+        {
+          "id": "one",
+          "title": "Trip",
+          "body": "Day one"
+        }
+      ],
+      "revision": 0
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "local",
+    "operation": "save",
+    "input": {
+      "records": [
+        {
+          "id": "one",
+          "title": "Trip",
+          "body": "Day one"
+        }
+      ],
+      "revision": 0
+    },
+    "caller": "agent",
+    "expect": "deny"
+  },
+  {
+    "connector": "local",
+    "operation": "delete",
+    "input": {
+      "id": "one",
+      "revision": 1,
+      "version": 1
+    },
+    "caller": "view",
+    "expect": "accept"
+  },
+  {
+    "connector": "local",
+    "operation": "delete",
+    "input": {
+      "id": "one",
+      "revision": 1,
+      "version": 1
+    },
+    "caller": "widget",
+    "expect": "deny"
+  },
+  {
+    "connector": "local",
+    "operation": "delete",
+    "input": {
+      "id": "one",
+      "revision": 1,
+      "version": 1
+    },
+    "caller": "agent",
+    "expect": "deny"
+  }
+]
