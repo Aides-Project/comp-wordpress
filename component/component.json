@@ -3,7 +3,7 @@
   "id": "wordpress",
   "name": "WordPress",
   "version": "1.0.0",
-  "minAidesVersion": "0.8.3",
+  "minAidesVersion": "0.8.6",
   "description": "Prepare WordPress drafts and review posts before publication.",
   "license": "MIT",
   "keywords": [
@@ -19,12 +19,12 @@
     {
       "id": "wordpress",
       "name": "Self-hosted WordPress",
-      "entry": "connector/wordpress.json"
+      "entry": "connectors/wordpress.json"
     },
     {
       "id": "local",
       "name": "Local drafts",
-      "entry": "connector/local.json"
+      "entry": "connectors/local.json"
     }
   ],
   "skills": [

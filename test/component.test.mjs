@@ -5,13 +5,13 @@ import test from 'node:test'
 const read = path => readFileSync(new URL('../component/'+path,import.meta.url),'utf8')
 const json = path => JSON.parse(read(path))
 const manifest = json('component.json')
-const wp = json('connector/wordpress.json')
+const wp = json('connectors/wordpress.json')
 const op = key => wp.operations.find(o=>o.id===key)
 const page = name => json('views/'+name+'.json')
 const action = (name,id)=>page(name).actions.find(a=>a.id===id)
 test('only an explicitly approved new draft is available to chat',()=>{
   assert.equal(manifest.id,'wordpress')
-  assert.equal(manifest.minAidesVersion,'0.8.3')
+  assert.equal(manifest.minAidesVersion,'0.8.6')
   assert.deepEqual(wp.operations.filter(o=>o.availability.includes('agent')).map(o=>o.id),['create'])
   assert.deepEqual(op('create').input.required,['resource','title','body'])
   assert.equal(op('create').input.properties.status,undefined)
@@ -52,7 +52,7 @@ test('media is a reviewed file handle and checksum, not a remote URL',()=>{
   for(const opID of ['list','read','upload']) assert.deepEqual(op(opID).availability,['view'])
 })
 test('local drafts use optimistic storage and never leave the workspace automatically',()=>{
-  const local=json('connector/local.json')
+  const local=json('connectors/local.json')
   for(const op of local.operations){
     assert.equal(op.execution.adapter,'storage')
     assert.deepEqual(op.availability,['view'])

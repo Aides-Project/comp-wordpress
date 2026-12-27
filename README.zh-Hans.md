@@ -29,7 +29,7 @@
 
 ## 使用条件 {#requirements}
 
-需要 Aides 0.8.3 或以上版本，支持生态服务 v2、原生展示 4 且两端能力一致。自托管站点需启用 HTTPS，站点与 WordPress 地址一致，提供标准 [REST 入口](https://developer.wordpress.org/rest-api/using-the-rest-api/discovery/) `/wp-json/`、[文章](https://developer.wordpress.org/rest-api/reference/posts/)和[媒体](https://developer.wordpress.org/rest-api/reference/media/)接口，并允许当前用户编辑。不支持跳转、自定义接口根路径或仅查询参数形式的固定链接。托管、存储、网络费用和限额由站点决定。[WordPress.com](docs/wordpress-com.md) 尚无获批的保密授权交换服务，暂不可用。
+需要 Aides 0.8.6 或以上版本，支持生态服务 v2、原生展示 4 且两端能力一致。自托管站点需启用 HTTPS，站点与 WordPress 地址一致，提供标准 [REST 入口](https://developer.wordpress.org/rest-api/using-the-rest-api/discovery/) `/wp-json/`、[文章](https://developer.wordpress.org/rest-api/reference/posts/)和[媒体](https://developer.wordpress.org/rest-api/reference/media/)接口，并允许当前用户编辑。不支持跳转、自定义接口根路径或仅查询参数形式的固定链接。托管、存储、网络费用和限额由站点决定。[WordPress.com](docs/wordpress-com.md) 尚无获批的保密授权交换服务，暂不可用。
 
 标题和正文分别最多 512 和 4096 个 UTF-8 字节，仅支持不含标记和短代码的纯文本。其他作者、受保护内容、复杂区块与模板只读，长文可能仅显示节选。请在原站编辑。每组分类或标签最多 20 个 ID。特色图限本站本人上传的 JPEG 和 PNG。上传限单帧、8 MiB 以内、单边最多 8192 像素且总计不超过 1600 万像素。文件名仅一个扩展名，最多 128 个 UTF-8 字节。替代文字最多 2048 个 UTF-8 字节，不含控制字符。
 
