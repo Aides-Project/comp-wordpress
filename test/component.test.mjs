@@ -76,3 +76,29 @@ test('widget reads only the queue, both languages cover all native surfaces',()=
     }
   }
 })
+test('queue previews show localized review status and site time without a site binding',()=>{
+  const widget=json('widgets/queue.json')
+  assert.equal(widget.size,'medium')
+  assert.deepEqual(widget.dataSources.map(s=>[s.operation,s.input]),[['queue',{resource:'$state.resource'}]])
+  const {version,variants,sample}=widget.widgetPresentation
+  assert.equal(version,1)
+  assert.deepEqual(variants,{small:{maxRows:1},medium:{maxRows:3},large:{maxRows:6}})
+  assert.deepEqual(Object.keys(sample),['rows'])
+  assert.deepEqual(sample.rows.map(row=>row.value),[
+    '@l10n:option.pending','@l10n:option.future','@l10n:option.future','@l10n:option.pending'
+  ])
+  for(const language of ['en','zh-Hans']){
+    const messages=json('locales/'+language+'.json')
+    const titles=new Set()
+    for(const row of sample.rows){
+      assert.match(row.title,/^@l10n:widget\.queue\.sample\.\w+\.title$/)
+      titles.add(messages[row.title.slice(6)])
+      if(row.value==='@l10n:option.future'){
+        assert.match(messages[row.detail.slice(6)],/\d{2}:\d{2}$/)
+      } else {
+        assert.equal(row.detail,undefined)
+      }
+    }
+    assert.equal(titles.size,sample.rows.length)
+  }
+})

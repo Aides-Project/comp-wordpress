@@ -12,7 +12,7 @@
 - **文章与发布**每页显示三篇，支持关键词、状态、分类 ID 和作者 ID。作者留空时查看本人。保持筛选条件不变，填写下一页页码。站点编辑可能改变顺序。
 - **分类与标签**每页查找 20 个条目。草稿中用逗号分隔数字 ID。新建时分类留空使用站点默认分类，编辑时至少保留一个分类。标签留空会清除。特色图填 0 移除。
 - **上传媒体**使用单独选择的文件或目录。先填写替代文字，再核对文件名和摘要并单独批准。原图及位置等元数据可能一同公开。请保存媒体 ID，后续发文失败不会移除已上传图片。
-- **待审与定时文章**是可选只读小组件，最多显示本人六篇文章。点按进入文章页核对。
+- **待审与定时文章**是可选只读小组件，小、中（默认）、大三档分别最多显示本人 1、3、6 篇文章。编辑器可离线预览虚构文章。点按进入文章页核对。
 
 ## 开始使用 {#getting-started}
 
@@ -41,7 +41,7 @@ WordPress 核心接口不支持原子版本条件。最后核对摘要至发出�
 
 ## 开发 {#development}
 
-使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。按[英文开发步骤](README.md#development)检查清单、双语、测试、发布资料和压缩包。宿主执行 EcoN11WordPressTests，另在独立环境验证页面正常、空、拒绝、错误状态以及归档安装、移除。
+使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。当前未发布源码需使用同时支持 connectors/ 和 widgetPresentation v1 的本地 CLI 与 SDK，待固定版本工具支持后再切换。按[英文开发步骤](README.md#development)检查清单、双语、测试、发布资料和压缩包。宿主执行 EcoN11WordPressTests，另在独立环境验证页面正常、空、拒绝、错误状态以及归档安装、移除。
 
 ## 贡献 {#contributing}
 

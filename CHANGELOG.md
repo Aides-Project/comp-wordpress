@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Added
+
+- Preview pending and scheduled posts offline in three widget sizes using fictional titles and dates.
+
+### Upgrade
+
+- Requires Aides 0.8.6 or later. The widget defaults to medium for new placements. Existing permissions and site connections stay unchanged.
+
 ## 1.0.0
 
 ### Added

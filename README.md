@@ -12,7 +12,7 @@ Prepare WordPress drafts and review posts before publication. Keep working notes
 - **Posts and publication** shows three posts per page. Search by words, status, category ID or author ID. A blank author means the signed-in writer. Check the site and author ID before editing. Keep filters unchanged as you enter the next page number. Recent edits can reorder results.
 - **Categories and tags** looks up 20 terms per page. Enter comma-separated IDs in drafts. A new post with no category uses the site default. To update, keep at least one category. Blank tags clear them. Set the featured image ID to 0 to remove it.
 - **Media upload** uses a separately chosen source. Enter alt text before checking the file. Check the name and digest, then approve one upload. Keep the media ID for a featured image. Uploaded files may be publicly accessible, including location metadata. A later post failure leaves the upload in the site's media library.
-- **Review and schedule** is an optional read-only widget with up to six of your pending or scheduled posts. Open the posts view for details.
+- **Review and schedule** is an optional read-only widget with up to six of your pending or scheduled posts. Choose small, medium (the default) or large to show up to one, three or six posts. The widget editor previews fictional posts offline. Open the posts view for details.
 
 ## Getting started
 
@@ -41,7 +41,7 @@ WordPress core has no atomic revision precondition for these operations. Another
 
 ## Development
 
-Use Node.js 24.12 or later. Set AIDES_COMPONENT_CLI to the absolute path of cli/index.mts in the [pinned tools checkout](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020). Use the CLI and SDK from that same revision. Only component/ is packaged.
+Use Node.js 24.12 or later. Set AIDES_COMPONENT_CLI to the absolute path of cli/index.mts in the [pinned tools checkout](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020). Use the CLI and SDK from that same revision. Only component/ is packaged. For this unreleased source, use a local CLI and SDK supporting connectors/ and widgetPresentation v1 until the pinned tools support both.
 
 ~~~sh
 node "$AIDES_COMPONENT_CLI" inspect

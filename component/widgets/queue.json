@@ -98,5 +98,42 @@
       "text": "@l10n:queue"
     }
   ],
-  "target": "posts"
+  "target": "posts",
+  "size": "medium",
+  "widgetPresentation": {
+    "version": 1,
+    "variants": {
+      "small": {
+        "maxRows": 1
+      },
+      "medium": {
+        "maxRows": 3
+      },
+      "large": {
+        "maxRows": 6
+      }
+    },
+    "sample": {
+      "rows": [
+        {
+          "title": "@l10n:widget.queue.sample.garden.title",
+          "value": "@l10n:option.pending"
+        },
+        {
+          "title": "@l10n:widget.queue.sample.bread.title",
+          "value": "@l10n:option.future",
+          "detail": "@l10n:widget.queue.sample.bread.time"
+        },
+        {
+          "title": "@l10n:widget.queue.sample.market.title",
+          "value": "@l10n:option.future",
+          "detail": "@l10n:widget.queue.sample.market.time"
+        },
+        {
+          "title": "@l10n:widget.queue.sample.hike.title",
+          "value": "@l10n:option.pending"
+        }
+      ]
+    }
+  }
 }
